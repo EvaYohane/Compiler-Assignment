@@ -1,4 +1,4 @@
-package assignment.gen;// Generated from C:/Users/Eva/Desktop/scores_ui/Compiler assignment\pdl.g4 by ANTLR 4.9.2
+package assignment.Compiler;// Generated from C:/Users/Eva/Documents/University/Computer science year 2/Intro to Compilers/Compiler-Assignment\pdl.g4 by ANTLR 4.9.2
 import org.antlr.v4.runtime.tree.ParseTreeVisitor;
 
 /**

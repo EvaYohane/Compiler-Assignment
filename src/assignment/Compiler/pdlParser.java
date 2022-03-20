@@ -1,4 +1,4 @@
-package assignment.gen;// Generated from C:/Users/Eva/Desktop/scores_ui/Compiler assignment\pdl.g4 by ANTLR 4.9.2
+package assignment.Compiler;// Generated from C:/Users/Eva/Documents/University/Computer science year 2/Intro to Compilers/Compiler-Assignment\pdl.g4 by ANTLR 4.9.2
 import org.antlr.v4.runtime.atn.*;
 import org.antlr.v4.runtime.dfa.DFA;
 import org.antlr.v4.runtime.*;
@@ -141,7 +141,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitProgram(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitProgram(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -218,7 +218,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitProgramHeader(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitProgramHeader(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -282,7 +282,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitGlobals(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitGlobals(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -342,7 +342,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitProgramEnds(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitProgramEnds(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -401,7 +401,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitBlock(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitBlock(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -492,7 +492,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitProcDefun(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitProcDefun(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -560,7 +560,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitComparator(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitComparator(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -615,7 +615,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitMath(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitMath(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -676,7 +676,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitOutputStatement(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitOutputStatement(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -743,7 +743,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitInputStatement(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitInputStatement(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -803,7 +803,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitProcedureCall(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitProcedureCall(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -886,7 +886,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitExpr(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitExpr(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -956,7 +956,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitAssignment(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitAssignment(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -1018,7 +1018,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitWhileLoop(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitWhileLoop(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -1103,7 +1103,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitIfElse(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitIfElse(this);
 			else return visitor.visitChildren(this);
 		}
 	}
@@ -1200,7 +1200,7 @@ public class pdlParser extends Parser {
 		}
 		@Override
 		public <T> T accept(ParseTreeVisitor<? extends T> visitor) {
-			if ( visitor instanceof pdlVisitor ) return ((pdlVisitor<? extends T>)visitor).visitValue(this);
+			if ( visitor instanceof pdlVisitor) return ((pdlVisitor<? extends T>)visitor).visitValue(this);
 			else return visitor.visitChildren(this);
 		}
 	}
